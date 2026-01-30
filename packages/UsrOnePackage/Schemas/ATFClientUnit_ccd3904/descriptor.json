@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "a66541af-b581-4481-b5d8-1d92792acafe",
+    "Name": "ATFClientUnit_ccd3904",
+    "ModifiedOnUtc": "\/Date(1769717771000)\/",
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "ClientUnit_ccd3904",
+    "DependsOn": []
+  }
+}

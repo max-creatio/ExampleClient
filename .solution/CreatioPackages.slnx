@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="..\packages\GlbExampleApplication\Files\GlbExampleApplication.csproj" />
+    <Project Path="..\packages\GlbHistoryInput\Files\GlbHistoryInput.csproj" />
+</Solution>

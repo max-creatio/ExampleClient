@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/GlbExampleApplication/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/GlbExampleApplication/Data/**" />
+		<Compile Remove="$(PkgPath)/GlbExampleApplication/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/GlbExampleApplication/Schemas\**" />
+		<Compile Remove="$(PkgPath)/GlbExampleApplication/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/GlbExampleApplication/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/GlbExampleApplication/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/GlbExampleApplication/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/GlbExampleApplication/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/GlbExampleApplication/Resources/**" />
+		<None Remove="$(PkgPath)/GlbExampleApplication/Assemblies/**" />
+		<None Remove="$(PkgPath)/GlbExampleApplication/Data/**" />
+		<None Remove="$(PkgPath)/GlbExampleApplication/SqlScripts/**" />
+		<None Remove="$(PkgPath)/GlbExampleApplication/Schemas/**" />
+		<None Remove="$(PkgPath)/GlbExampleApplication/Resources/**" />
+  </ItemGroup>
+</Project>

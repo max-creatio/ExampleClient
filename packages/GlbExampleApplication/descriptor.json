@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "e9c3e2a0-8d30-4f2a-9484-ce664f92f810",
+    "Name": "GlbExampleApplication",
+    "Type": 1,
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/GlbExampleApplication.csproj",
+    "DependsOn": []
+  }
+}
